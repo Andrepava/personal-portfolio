@@ -29,13 +29,13 @@
 
 <section>
     <h2>Project status:</h2>
-    <p>Project under development. Updated regularly during the Boolean course.</p>
+    <p>Version 0.1 is live. Updated regularly throughout the Boolean course.</p>
 </section>
 
 
 <section>
     <h2>Live Demo:</h2>
-    <p>Coming soon.</p>
+    <a href="https://andrepava.github.io/personal-portfolio/">View Personal Portfolio</a>
 </section>
 
 
