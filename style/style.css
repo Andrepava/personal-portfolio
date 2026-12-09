@@ -1,0 +1,78 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(../assets/img/hero-background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    position: relative;
+}
+
+.presentation {
+    padding: 50px;
+}
+
+.title {
+    font-family: "Cinzel", "Cormorant Garamond", serif;
+    color: #D4C9B0;
+    font-size: 45px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+
+}
+
+.line {
+    color: #A68B56;
+    max-width: 530px;
+}
+
+.subtitle {
+    font-family: "Cinzel", "Cormorant Garamond", serif;
+    color: #A68B56;
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.paragraph {
+    font-family: "Cinzel", "Cormorant Garamond", serif;
+    color: #D4C9B0;
+    font-size: 20px;
+    padding: 50px;
+    letter-spacing: 1px;
+}
+
+.paragraph p {
+    max-width: 550px;
+}
+
+.link a {
+    padding: 10px 30px;
+    color: #A68B56;
+    text-decoration: none;
+    display: inline-block;
+    border: solid #A68B56;
+    background-color: rgba(13, 13, 13, 0.65);
+}
+
+.link {
+    font-family: "Cinzel", "Cormorant Garamond", serif;
+    font-size: 18px;
+    padding: 50px;
+}
+
+.reference {
+    color: #D4C9B0;
+    text-shadow: 1px 2px 4px #0D0D0D;
+    font-family: "Cinzel", "Cormorant Garamond", serif;
+    font-size: 20px;
+    text-align: right;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
