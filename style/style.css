@@ -4,75 +4,103 @@
     box-sizing: border-box;
 }
 
-body {
-    background-image: url(../assets/img/hero-background.png);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
-    position: relative;
+:root {
+    --color-background: #111111;
+    --color-surface: #1c1c1a;
+    --color-accent: #b49a65;
+    --color-text: #e0d6be;
+    --color-footer: #0c0c0c;
 }
 
-.presentation {
-    padding: 50px;
+body {
+    display: flex;
+    flex-direction: column;
+    background-image: url(../assets/img/hero-background-mobile.webp);
+    padding: 1em;
+    background-color: var(--color-background);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    background-attachment: fixed;
+    font-family: "Cormorant Garamond", serif;
+    color: var(--color-text);
+
+}
+
+main {
+    flex-grow: 1;
+}
+
+.hero-section {
+    min-height: 45vh;
 }
 
 .title {
-    font-family: "Cinzel", "Cormorant Garamond", serif;
-    color: #D4C9B0;
-    font-size: 45px;
-    letter-spacing: 3px;
-    margin-bottom: 10px;
-
+    font-family: "Cinzel", serif;
+    font-size: 2rem;
 }
 
 .line {
-    color: #A68B56;
-    max-width: 530px;
+    color: var(--color-accent);
+    margin-top: 30px;
+    margin-bottom: 30px;
 }
 
 .subtitle {
-    font-family: "Cinzel", "Cormorant Garamond", serif;
-    color: #A68B56;
-    font-size: 30px;
-    letter-spacing: 2px;
-    margin-top: 10px;
+    font-size: 1.7rem;
+    color: var(--color-accent);
+    font-weight: 700;
+    margin-bottom: 30px;
 }
 
-.paragraph {
-    font-family: "Cinzel", "Cormorant Garamond", serif;
-    color: #D4C9B0;
-    font-size: 20px;
-    padding: 50px;
-    letter-spacing: 1px;
+.about {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    font-weight: 600;
+    margin-top: 15px;
+    letter-spacing: 0.7px;
 }
 
-.paragraph p {
-    max-width: 550px;
+.ongoing-projects {
+    padding: 20px;
+    backdrop-filter: blur(5px);
 }
 
-.link a {
-    padding: 10px 30px;
-    color: #A68B56;
+h2 {
+    font-family: "Cinzel", serif;
+    font-size: 1.5rem;
+    color: var(--color-accent);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.list {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+li {
+    margin-bottom: 20px;
+}
+
+a {
+    font-size: 1rem;
     text-decoration: none;
-    display: inline-block;
-    border: solid #A68B56;
-    background-color: rgba(13, 13, 13, 0.65);
-}
-
-.link {
-    font-family: "Cinzel", "Cormorant Garamond", serif;
-    font-size: 18px;
-    padding: 50px;
+    text-align: center;
+    color: var(--color-text);
+    padding: 10px 30px;
+    border: solid var(--color-accent);
+    background-color: var(--color-background);
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
 }
 
 .reference {
-    color: #D4C9B0;
-    text-shadow: 1px 2px 4px #0D0D0D;
-    font-family: "Cinzel", "Cormorant Garamond", serif;
-    font-size: 20px;
-    text-align: right;
-    position: absolute;
-    bottom: 10px;
-    right: 10px;
+    font-size: 1.2rem;
+    text-align: center;
+    color: var(--color-accent);
 }
