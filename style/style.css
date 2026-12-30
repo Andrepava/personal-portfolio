@@ -15,7 +15,7 @@
 body {
     display: flex;
     flex-direction: column;
-    background-image: url(../assets/img/hero-background-mobile-new.webp.jpg);
+    background-image: url(../assets/img/hero-background-mobile-new.webp);
     padding: 1em;
     background-color: var(--color-background);
     background-size: cover;
